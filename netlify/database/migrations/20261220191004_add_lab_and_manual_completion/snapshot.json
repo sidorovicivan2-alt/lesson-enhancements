@@ -1,0 +1,119 @@
+{
+  "version": "8",
+  "dialect": "postgres",
+  "id": "f0e25aa2-f788-4ed0-b8c8-4fa50e81f11d",
+  "prevIds": [
+    "024d5349-e218-403d-9ce9-03e3d64e17f6"
+  ],
+  "ddl": [
+    {
+      "isRlsEnabled": false,
+      "name": "lesson_results",
+      "entityType": "tables",
+      "schema": "public"
+    },
+    {
+      "type": "uuid",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "learner",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "lesson",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "saved",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "integer",
+      "typeSchema": null,
+      "notNull": false,
+      "dimensions": 0,
+      "default": null,
+      "generated": null,
+      "identity": null,
+      "name": "best",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "matched",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "lab",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "type": "boolean",
+      "typeSchema": null,
+      "notNull": true,
+      "dimensions": 0,
+      "default": "false",
+      "generated": null,
+      "identity": null,
+      "name": "manual",
+      "entityType": "columns",
+      "schema": "public",
+      "table": "lesson_results"
+    },
+    {
+      "columns": [
+        "learner",
+        "lesson"
+      ],
+      "nameExplicit": false,
+      "name": "lesson_results_pkey",
+      "entityType": "pks",
+      "schema": "public",
+      "table": "lesson_results"
+    }
+  ],
+  "renames": []
+}
